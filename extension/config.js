@@ -19,7 +19,7 @@ const PAIRED_CONFIG = {
     ANTHROPIC_MODEL:   'claude-sonnet-4-6',
 
     // Web app URL (Vercel dashboard)
-    WEBAPP_URL: 'https://paired-webapp.vercel.app/',
+    WEBAPP_URL: 'https://paired-pilot.vercel.app',
 
     // Supported platforms and their conversation ID patterns
     PLATFORMS: {

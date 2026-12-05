@@ -374,7 +374,7 @@
         const webAppBtn = el('button', { className: 'paired-btn paired-btn-secondary' }, '↗ Open dashboard');
         webAppBtn.addEventListener('click', () => {
             chrome.runtime.sendMessage({ type: 'GET_AUTH' }, auth => {
-                window.open(`https://paired-pilot.vercel.app`, '_blank');
+                window.open(PAIRED_CONFIG.WEBAPP_URL, '_blank');
             });
         });
         body.appendChild(webAppBtn);

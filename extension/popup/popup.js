@@ -60,7 +60,7 @@ async function init() {
 
     // Dashboard button
     dashBtn.addEventListener('click', () => {
-        chrome.tabs.create({ url: 'https://paired-pilot.vercel.app' });
+        chrome.tabs.create({ url: PAIRED_CONFIG.WEBAPP_URL });
         window.close();
     });
 }

@@ -7,13 +7,7 @@
 // 4. Message routing between content script and service worker
 // ============================================================
 
-const PAIRED_CONFIG = {
-    SUPABASE_URL: 'https://aehdoqrruyvzrlyujqej.supabase.co',
-    SUPABASE_ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFlaGRvcXJydXl2enJseXVqcWVqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTIwMTI3MjUsImV4cCI6MjEwNzU4ODcyNX0.wAY85EpBfusumuebianUqQG4_2969ZkGpzImSw6eAFQ',
-    ANTHROPIC_API_KEY: 'YOUR_ANTHROPIC_API_KEY_HERE',
-    ANTHROPIC_MODEL: 'claude-sonnet-5-5',
-    WEBAPP_URL: 'https://paired-pilot.vercel.app'
-};
+importScripts('/config.js');
 
 // ----------------------------------------------------------
 // Supabase client (lightweight fetch-based, no SDK needed)

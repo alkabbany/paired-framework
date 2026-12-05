@@ -29,7 +29,7 @@
         "https://chatgpt.com/c/*",
         "https://gemini.google.com/app/*"
       ],
-      "js": ["content/content.js"],
+      "js": ["config.js", "content/content.js"],
       "css": ["content/panel.css"],
       "run_at": "document_idle"
     }
