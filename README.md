@@ -25,7 +25,7 @@ Preprint: https://arxiv.org/abs/2605.24325
 ## Framework Overview
 
 PAIRED organizes documentation around four research stages (Ideation, 
-Design, Execution, Reporting) and a five-role AI taxonomy arranged by 
+Design, Execution, Reporting) and a six-role AI taxonomy arranged by 
 agency level:
 
 | Role | Description |
